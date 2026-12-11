@@ -4,8 +4,7 @@ BillWatt is an Android app that estimates monthly electricity bills using a bloc
 
 ## Download
 
-[Download BillWatt APK](https://github.com/RazmanJamil/BillWatt/raw/main/apk/BillWatt.apk)
-
+[Download BillWatt APK](https://github.com/RazmanJamil/BillWatt/raw/master/app/release/BillWatt_ICT602_2023960051.apk)
 Install the APK on an Android phone. You may need to allow installs from unknown sources.
 
 ## Features
