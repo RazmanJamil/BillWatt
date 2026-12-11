@@ -68,4 +68,5 @@ Minimum SDK: API 24 (Android 7.0)
 
 Muhammad Razman bin Jamil
 Student ID: 2023960051
-ICT602 Mobile Technology and Development, UiTM
+Course : ICT602 - Mobile Technology and Development
+UiTM Shah Alam
